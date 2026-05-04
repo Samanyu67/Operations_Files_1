@@ -1,0 +1,11 @@
+file = open('Codingal (1).txt', 'r')
+print("Reading first line")
+print(file.readline())
+file.close()
+
+file = open('Codingal (1).txt', 'r')
+print("Reading first 3 lines")
+print(file.readline())
+print(file.readline())
+print(file.readline())
+file.close()
